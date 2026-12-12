@@ -1,52 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Sai Krishna — filmmaker, director and video editor. Selected films, edits and creative work.">
-<meta name="theme-color" content="#10100f">
-<title>Sai Krishna — Filmmaker & Editor</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09090b">
+<meta name="description" content="Sai Krishna — filmmaker, director and editor. A cinematic portfolio of films, craft and creative work.">
+<title>Sai Krishna — A Filmmaker's Journey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="grain" aria-hidden="true"></div>
-<div class="intro-screen" id="introScreen"><div class="intro-orbit"></div><p class="mono">A CREATIVE EXPEDITION / 001</p><div class="intro-title">THE WORLD<br>BEHIND THE <em>FRAME.</em></div><button class="start-journey" id="startJourney">START THE JOURNEY <span>↗</span></button><small class="mono">BEST EXPERIENCED WITH SOUND OFF & CURIOSITY ON</small></div>
-<div class="journey-hud"><div class="hud-track"><span class="hud-progress" id="hudProgress"></span></div><span class="hud-label mono" id="hudLabel">01 / THE CALL</span><a href="#top" class="hud-top mono">↑ TOP</a></div>
-<header class="site-header"><a class="brand" href="#top">SK<span>®</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><i></i><i></i></button>
-<nav class="nav"><a href="#work">02 / The archive</a><a href="#craft">03 / The edit suite</a><a href="#about">04 / The maker</a><a href="#contact">05 / The next chapter</a></nav></header>
-<main id="top">
-<section class="hero checkpoint" data-chapter="01 / THE CALL">
-<div class="hero-top mono"><span>INDEPENDENT FILMMAKER / VIDEO EDITOR</span><span>BASED IN INDIA · 2026</span></div>
-<div class="hero-copy reveal"><p class="kicker"><b></b> DIRECTING · EDITING · VISUAL STORYTELLING</p><h1>Frames that<br> <em>feel like something.</em></h1>
-<p class="hero-intro">I’m Sai Krishna — a filmmaker and editor shaping ideas into visual experiences. From the first frame to the final cut, I care about rhythm, emotion and the details in between.</p>
-<div class="hero-actions"><a class="button button-acid" href="#work">Explore selected work <span>↘</span></a><a class="under-link" href="#contact">Have a project? Let's talk ↗</a></div></div>
-<div class="hero-stamp mono"><span class="checkpoint-badge">CHECKPOINT 01</span><span>DIRECTOR'S CUT</span><strong>01<span>/</span>26</strong><span>SCROLL TO EXPLORE ↓</span></div>
-<div class="hero-orbit" aria-hidden="true"><div class="orbit-ring"></div><div class="orbit-core">REC<span>●</span></div></div>
+<div class="film-grain" aria-hidden="true"></div>
+<div class="film-progress"><span id="progressBar"></span></div>
+<header class="topbar">
+  <a class="wordmark" href="#opening">SAI KRISHNA<span> / FILMMAKER</span></a>
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  <nav class="nav">
+    <a href="#origin">THE ORIGIN</a><a href="#films">THE FILMS</a><a href="#craft">THE CRAFT</a><a href="#about">THE MAKER</a><a href="#contact">CONTACT</a>
+  </nav>
+</header>
+<main>
+<section class="scene opening" id="opening" data-scene="01">
+  <div class="opening-image" aria-hidden="true"></div>
+  <div class="opening-vignette"></div>
+  <div class="opening-meta mono"><span>AN INDEPENDENT CREATIVE PORTFOLIO</span><span>INDIA · 2026</span></div>
+  <div class="opening-title">
+    <p class="eyebrow">DIRECTOR / EDITOR / STORYTELLER</p>
+    <h1>Every frame<br>has a <em>feeling.</em></h1>
+    <p class="opening-intro">I'm Sai Krishna. I make films, shape images and look for the stories hiding in ordinary moments.</p>
+    <a class="enter-link" href="#origin"><span class="enter-line"></span> ENTER THE STORY <b>↓</b></a>
+  </div>
+  <div class="opening-credit mono"><span>SCROLL TO BEGIN</span><span>WRITTEN IN LIGHT · CUT IN TIME</span></div>
+  <span class="frame-number mono">01 — 06</span>
 </section>
-<section class="ticker" aria-label="Creative disciplines"><div class="ticker-track mono"><span>STORY FIRST</span> ✳ <span>FRAME BY FRAME</span> ✳ <span>THOUGHTFUL CUTS</span> ✳ <span>VISUAL RHYTHM</span> ✳ <span>STORY FIRST</span> ✳ <span>FRAME BY FRAME</span> ✳</div></section>
-<section id="work" class="section work-section checkpoint" data-chapter="02 / THE ARCHIVE">
-<div class="section-head reveal"><div><p class="eyebrow mono">01 / SELECTED FILMOGRAPHY</p><h2>Stories in<br><em>motion.</em></h2></div><p class="section-note">A selection of film projects, each with its own visual language, pace and point of view.</p></div>
-<div class="work-grid">
-<article class="project project-feature reveal"><div class="poster poster-one"><span class="frame-count mono">01 — SHORT FILM</span><span class="poster-title">THEN<br>VERIKA</span><span class="poster-foot mono">A STORY. A SILVER OWL.</span><span class="crosshair">＋</span></div><div class="project-info"><div><h3>THENVERIKA</h3><p>Short film <i>/</i> Writing · Direction · Editing</p></div><span class="project-award mono">SILVER OWL AWARD</span></div></article>
-<article class="project reveal"><div class="poster poster-two"><span class="frame-count mono">02 — SANSKRIT FILM</span><span class="poster-title serif">SVADHARMA</span><span class="poster-foot mono">DIRECTION / STORY</span></div><div class="project-info"><div><h3>SVADHARMA</h3><p>Short film <i>/</i> Writing · Direction</p></div><span class="project-index mono">02</span></div></article>
-<article class="project reveal"><div class="poster poster-three"><span class="frame-count mono">03 — AWARENESS FILM</span><span class="poster-title">ASAKTHI</span><span class="poster-foot mono">A VISUAL MESSAGE</span></div><div class="project-info"><div><h3>ASAKTHI</h3><p>Short film <i>/</i> Direction · Editing</p><p class="award-copy">Best Health Awareness Short Film — 2nd Karnataka International Film Festival</p></div><span class="project-index mono">03</span></div></article>
-<article class="project reveal"><div class="poster poster-four"><span class="frame-count mono">04 — KANNADA SHORT</span><span class="poster-title serif">QUEUE</span><span class="poster-foot mono">STORIES IN THE EVERYDAY</span></div><div class="project-info"><div><h3>QUEUE</h3><p>Short film <i>/</i> Creative development</p></div><span class="project-index mono">04</span></div></article>
-</div>
-<div class="checkpoint-banner mono"><span>CHECKPOINT 02 CLEARED</span><span>NEW STORIES UNLOCKED ✳</span></div><div class="work-bottom mono"><span>MORE FRAMES. MORE STORIES.</span><span>FILMOGRAPHY / 2026 ↗</span></div>
+
+<section class="scene origin" id="origin" data-scene="02">
+  <div class="scene-image origin-image" aria-hidden="true"></div><div class="scene-shade"></div>
+  <div class="scene-content origin-content">
+    <p class="eyebrow mono">CHAPTER 01 · THE ORIGIN</p>
+    <h2>It starts with<br>a <em>point of view.</em></h2>
+    <p class="scene-copy">Before the camera rolls, there is a question. A detail. A moment that refuses to leave your mind. That's where my process begins — with curiosity, observation and the urge to turn an idea into an image.</p>
+    <div class="scene-caption mono"><span>THE FIRST SPARK</span><span>01 / THE BEGINNING</span></div>
+  </div>
+  <span class="frame-number mono">02 — 06</span>
 </section>
-<section id="craft" class="craft-section section checkpoint" data-chapter="03 / THE EDIT SUITE"><div class="section-head reveal"><div><p class="eyebrow mono">02 / POST-PRODUCTION & PROCESS</p><h2>The art is in<br><em>the cut.</em></h2></div><p class="section-note">A good edit doesn’t just arrange shots. It finds the pulse of a story.</p></div>
-<div class="edit-console reveal"><div class="console-top mono"><span><b class="live-dot"></b> EDIT SUITE / CREATIVE TOOLKIT</span><span>SEQUENCE 01 · 24 FPS</span></div>
-<div class="timeline"><div class="ruler mono"><span>00:00</span><span>00:08</span><span>00:16</span><span>00:24</span><span>00:32</span><span>00:40</span></div>
-<div class="track"><label class="mono">V1</label><div class="clip clip-a">OPENING / VISUAL</div><div class="clip clip-b">CUTAWAY</div><div class="clip clip-c">HERO SHOT</div><div class="clip clip-d">END FRAME</div></div>
-<div class="track"><label class="mono">V2</label><div class="clip clip-overlay">TEXT / TITLES</div><div class="clip clip-overlay short">GRAPHIC</div></div>
-<div class="track audio-track"><label class="mono">A1</label><div class="waveform"></div></div></div>
-<div class="console-bottom mono"><span>ASSEMBLE → SHAPE → REFINE → EXPORT</span><span>MADE FRAME BY FRAME</span></div></div>
-<div class="checkpoint-banner mono"><span>CHECKPOINT 03 CLEARED</span><span>CRAFT LEVEL UP ✳</span></div><div class="skills-grid"><div class="skill"><span class="skill-no mono">01</span><h3>Direction & storytelling</h3><p>Concept development, screenwriting, visual planning and guiding a story from page to screen.</p></div><div class="skill"><span class="skill-no mono">02</span><h3>Editing & post</h3><p>Editorial rhythm, pacing, transitions, sound-led cuts and finishing.</p></div><div class="skill"><span class="skill-no mono">03</span><h3>Motion & design</h3><p>Titles, motion graphics and visual treatments that support the story.</p></div><div class="skill"><span class="skill-no mono">04</span><h3>Production</h3><p>Planning, collaboration, event coverage and carrying creative work through delivery.</p></div></div>
-<div class="software mono"><span>TOOLS I WORK WITH</span><b>ADOBE PREMIERE PRO</b><b>AFTER EFFECTS</b><b>DAVINCI RESOLVE</b></div>
+
+<section class="scene films" id="films" data-scene="03">
+  <div class="films-heading">
+    <p class="eyebrow mono">CHAPTER 02 · SELECTED FILMOGRAPHY</p>
+    <h2>Stories that<br>stay <em>after the cut.</em></h2>
+    <p class="films-intro">A few worlds I've had the chance to create, shape and bring to the screen.</p>
+  </div>
+  <div class="film-list">
+    <article class="film-entry film-one"><div class="film-still"><span class="still-word">THEN<br>VERIKA</span><span class="still-meta mono">SHORT FILM · SILVER OWL AWARD</span></div><div class="film-details"><span class="film-index mono">01</span><div><h3>THENVERIKA</h3><p>Short film · Writing / Direction / Editing</p></div><span class="film-arrow">↗</span></div></article>
+    <article class="film-entry film-two"><div class="film-still"><span class="still-word serif">SVADHARMA</span><span class="still-meta mono">SANSKRIT SHORT FILM</span></div><div class="film-details"><span class="film-index mono">02</span><div><h3>SVADHARMA</h3><p>Short film · Writing / Direction</p></div><span class="film-arrow">↗</span></div></article>
+    <article class="film-entry film-three"><div class="film-still"><span class="still-word">ASAKTHI</span><span class="still-meta mono">HEALTH AWARENESS FILM</span></div><div class="film-details"><span class="film-index mono">03</span><div><h3>ASAKTHI</h3><p>Short film · Direction / Editing</p><small>Best Health Awareness Short Film — 2nd Karnataka International Film Festival</small></div><span class="film-arrow">↗</span></div></article>
+    <article class="film-entry film-four"><div class="film-still"><span class="still-word serif">QUEUE</span><span class="still-meta mono">KANNADA SHORT FILM</span></div><div class="film-details"><span class="film-index mono">04</span><div><h3>QUEUE</h3><p>Short film · Creative development</p></div><span class="film-arrow">↗</span></div></article>
+  </div>
+  <div class="films-end mono"><span>THE ARCHIVE CONTINUES</span><span>MORE STORIES IN THE MAKING ↓</span></div>
+  <span class="frame-number mono">03 — 06</span>
 </section>
-<section id="about" class="about-section section checkpoint" data-chapter="04 / THE MAKER"><div class="about-label mono reveal">03 / THE PERSON BEHIND THE FRAME</div><div class="about-content reveal"><h2>Curious by nature.<br><em>Precise by craft.</em></h2><div><p class="about-lead">I’m a filmmaker and B.Com student at Sri Sathya Sai Institute of Higher Learning, interested in the intersection of cinema, communication and people.</p><p>Working across independent films, institutional media and creative projects has taught me to think beyond the frame — to plan, collaborate, solve problems and deliver with intention. I’m building a practice grounded in strong storytelling and thoughtful execution.</p><a class="under-link dark-link" href="#contact">A little more about what I do ↗</a></div></div><div class="checkpoint-banner mono"><span>CHECKPOINT 04 CLEARED</span><span>MEET THE MAKER ✳</span></div><div class="about-bottom mono"><span>STORYTELLING × STRATEGY</span><span>BRINDAVAN / INDIA</span></div></section>
-<section class="recognition section checkpoint" data-chapter="05 / THE MILESTONES"><p class="eyebrow mono">05 / MILESTONE BOARD</p><h2 class="milestone-heading">Every frame<br>leaves a <em>mark.</em></h2><div class="checkpoint-banner mono"><span>CHECKPOINT 05 CLEARED</span><span>MILESTONES LOGGED ✳</span></div><div class="recognition-row"><strong>Silver Owl Award</strong><span>THENVERIKA · SHORT FILM</span><b>01</b></div><div class="recognition-row"><strong>Best Health Awareness Short Film</strong><span>ASAKTHI · 2ND KARNATAKA INTERNATIONAL FILM FESTIVAL</span><b>02</b></div><div class="recognition-row"><strong>B.Com</strong><span>SRI SATHYA SAI INSTITUTE OF HIGHER LEARNING</span><b>03</b></div></section>
-<section id="contact" class="contact-section section checkpoint" data-chapter="06 / THE NEXT CHAPTER"><p class="eyebrow mono">06 / FINAL CHECKPOINT · YOUR NEXT FRAME STARTS HERE</p><h2>Have a story<br>to <em>tell?</em></h2><div class="contact-bottom"><div><p>For collaborations, editing projects, creative work or just a good conversation.</p><a class="contact-email" href="mailto:ms.saikrishna62@gmail.com">ms.saikrishna62@gmail.com ↗</a></div><div class="contact-links mono"><a href="https://www.linkedin.com/in/m-s-sai-krishna-b02a0a375/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/mssaikrishna62-debug" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a></div></div></section>
-</main><footer class="footer mono"><span>SAI KRISHNA © 2026</span><span>EXPEDITION COMPLETE · MORE CHAPTERS AHEAD</span><a href="#top">BACK TO TOP ↑</a></footer>
-<script src="script.js"></script></body></html>
+
+<section class="scene craft" id="craft" data-scene="04">
+  <div class="scene-image craft-image" aria-hidden="true"></div><div class="scene-shade"></div>
+  <div class="scene-content craft-content">
+    <p class="eyebrow mono">CHAPTER 03 · THE CRAFT</p>
+    <h2>Find the rhythm.<br><em>Feel the cut.</em></h2>
+    <p class="scene-copy">Direction gives a story its intention. Editing gives it rhythm. I enjoy the space where the two meet — shaping performances, images, sound and silence into something that feels whole.</p>
+    <div class="craft-columns">
+      <div><span class="mono">01 / VISUAL STORY</span><h3>Direction & writing</h3><p>Concepts, screenwriting, visual planning and storytelling.</p></div>
+      <div><span class="mono">02 / THE FINAL CUT</span><h3>Editing & post</h3><p>Editorial rhythm, pacing, sound, titles and finishing.</p></div>
+      <div><span class="mono">03 / THE FRAME</span><h3>Production</h3><p>Cinematography, creative coordination and visual communication.</p></div>
+    </div>
+    <div class="software mono"><span>TOOLS</span> PREMIERE PRO <i>·</i> AFTER EFFECTS <i>·</i> DAVINCI RESOLVE</div>
+  </div>
+  <span class="frame-number mono">04 — 06</span>
+</section>
+
+<section class="scene maker" id="about" data-scene="05">
+  <div class="maker-image" aria-hidden="true"></div>
+  <div class="maker-copy">
+    <p class="eyebrow mono">CHAPTER 04 · THE MAKER</p>
+    <h2>Behind every<br>frame, a <em>human.</em></h2>
+    <p class="maker-lead">I'm Sai Krishna — a filmmaker and B.Com student at Sri Sathya Sai Institute of Higher Learning.</p>
+    <p>Working across independent films, institutional media and creative projects has taught me to think beyond the frame: to plan carefully, collaborate openly, solve problems and deliver with intention. I'm building a practice grounded in strong storytelling and thoughtful execution.</p>
+    <div class="maker-signature">Sai Krishna<span class="mono">DIRECTOR · EDITOR · ALWAYS LEARNING</span></div>
+  </div>
+  <span class="frame-number mono">05 — 06</span>
+</section>
+
+<section class="scene final-scene" id="contact" data-scene="06">
+  <div class="final-backdrop"></div>
+  <div class="final-copy">
+    <p class="eyebrow mono">CHAPTER 05 · THE NEXT FRAME</p>
+    <h2>The next story<br>could be <em>ours.</em></h2>
+    <p>For collaborations, editing projects, creative work or a conversation about stories worth telling.</p>
+    <a class="email-link" href="mailto:ms.saikrishna62@gmail.com">ms.saikrishna62@gmail.com <span>↗</span></a>
+    <div class="social-links mono"><a href="https://www.linkedin.com/in/m-s-sai-krishna-b02a0a375/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/mssaikrishna62-debug" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a></div>
+  </div>
+  <footer class="end-credits mono"><span>SAI KRISHNA © 2026</span><span>THIS IS ONLY THE BEGINNING</span><a href="#opening">REPLAY THE FILM ↑</a></footer>
+  <span class="frame-number mono">06 — 06</span>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
