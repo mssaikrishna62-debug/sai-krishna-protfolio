@@ -1,11 +1,32 @@
-const menuButton=document.querySelector(".menu-toggle");const nav=document.querySelector(".nav");
-menuButton?.addEventListener("click",()=>{const open=nav.classList.toggle("open");menuButton.setAttribute("aria-expanded",String(open));});
+const menuButton=document.querySelector(".menu-toggle");
+const nav=document.querySelector(".nav");
+menuButton?.addEventListener("click",()=>{const isOpen=nav.classList.toggle("open");menuButton.setAttribute("aria-expanded",String(isOpen));});
 document.querySelectorAll(".nav a").forEach(link=>link.addEventListener("click",()=>{nav.classList.remove("open");menuButton?.setAttribute("aria-expanded","false");}));
-const intro=document.getElementById("introScreen");const start=document.getElementById("startJourney");
-start?.addEventListener("click",()=>{intro?.classList.add("is-gone");document.body.classList.add("journey-started");document.getElementById("top")?.scrollIntoView({behavior:"smooth"});});
-const items=document.querySelectorAll(".reveal");
-if("IntersectionObserver" in window){const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");revealObserver.unobserve(entry.target);}}),{threshold:.12});items.forEach(item=>revealObserver.observe(item));}else{items.forEach(item=>item.classList.add("visible"));}
-const chapters=[...document.querySelectorAll(".checkpoint")];const progress=document.getElementById("hudProgress");const label=document.getElementById("hudLabel");
-function updateJourney(){const max=document.documentElement.scrollHeight-window.innerHeight;const pct=max>0?Math.min(100,Math.max(0,window.scrollY/max*100)):0;if(progress)progress.style.height=pct+"%";let active=chapters[0];for(const chapter of chapters){if(chapter.getBoundingClientRect().top<window.innerHeight*.55)active=chapter;}if(label&&active)label.textContent=active.dataset.chapter||"THE JOURNEY";}
-window.addEventListener("scroll",updateJourney,{passive:true});window.addEventListener("resize",updateJourney);updateJourney();
-document.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener("click",event=>{const target=document.querySelector(link.getAttribute("href"));if(target){event.preventDefault();target.scrollIntoView({behavior:"smooth"});}}));
+const progress=document.getElementById("progressBar");
+const topbar=document.querySelector(".topbar");
+let ticking=false;
+function updateScroll(){
+  const max=document.documentElement.scrollHeight-window.innerHeight;
+  const amount=max>0?Math.min(100,Math.max(0,window.scrollY/max*100)):0;
+  if(progress)progress.style.width=amount+"%";
+  topbar?.classList.toggle("scrolled",window.scrollY>40);
+  ticking=false;
+}
+window.addEventListener("scroll",()=>{if(!ticking){window.requestAnimationFrame(updateScroll);ticking=true;}},{passive:true});
+updateScroll();
+const scenes=[...document.querySelectorAll(".scene")];
+if("IntersectionObserver" in window){
+  const observer=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add("scene-enter");
+        observer.unobserve(entry.target);
+      }
+    });
+  },{threshold:.18});
+  scenes.forEach(scene=>observer.observe(scene));
+}else{scenes.forEach(scene=>scene.classList.add("scene-enter"));}
+document.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener("click",event=>{
+  const target=document.querySelector(link.getAttribute("href"));
+  if(target){event.preventDefault();target.scrollIntoView({behavior:"smooth",block:"start"});}
+}));
